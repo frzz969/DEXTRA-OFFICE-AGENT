@@ -21,7 +21,7 @@ AI orchestration adalah pusat produk. HR, Finance, Inventory, dan Operations ada
 
 Ini target architecture. Mulai sebagai modular monolith; pisahkan service hanya bila benar-benar dibutuhkan. Status implementasi dijaga apa adanya di [`docs/architecture/implementation-status.md`](docs/architecture/implementation-status.md): UI web sudah build tetapi masih memakai mock store, backend FastAPI masih diport, dan `apps/worker` masih kerangka.
 
-## Fitur
+## Features
 
 - Dashboard eksekutif dengan ringkasan lintas domain.
 - Empat domain bisnis: HR, Finance, Inventory, dan Operations.
@@ -52,7 +52,7 @@ Ini target architecture. Mulai sebagai modular monolith; pisahkan service hanya 
 | Governance         | RBAC + capability + policy/approval/mandate                |
 | Testing            | pytest (backend). Runner JS belum terpasang                |
 
-## Struktur
+## Project Structure
 
 ```text
 apps/            web (Next.js), api (FastAPI), worker (kerangka)
@@ -128,13 +128,8 @@ Screenshot berasal dari UI yang masih memakai mock store. Integrasi API belum te
 - [`docs/decisions/0002-backend-fastapi.md`](docs/decisions/0002-backend-fastapi.md): alasan backend FastAPI, bukan TypeScript.
 - [`docs/API-CONTRACT-P7-P12.md`](docs/API-CONTRACT-P7-P12.md): kontrak endpoint dan daftar rute terverifikasi.
 
-## Contributing
-
-Kontribusi lewat issue atau pull request. Baca `AGENTS.md` dan `design.md` sebelum menulis kode, lalu ikuti [template PR](.github/PULL_REQUEST_TEMPLATE.md).
-
 ## Author
 
 **Faras Fadhil Firdaus**
-
 - GitHub: [@frzz969](https://github.com/frzz969)
-- Portfolio: [frzz969.github.io/portofolio-faraz](https://frzz969.github.io/portofolio-faraz/)
+- Portfolio: https://frzz969.github.io/portofolio-faraz/
